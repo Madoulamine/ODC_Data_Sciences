@@ -1,0 +1,4 @@
+supposons que nous sommes 35,
+chaque personne depose 100mille
+combien de mois faut il pour atteindre 10millions
+l'objectif c'est utiliser la boucle for ou while
